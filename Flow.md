@@ -1,16 +1,46 @@
+# MVP
+
+Project from day 0 to project completed
+
+Pre-requisites:
+* Website/smart contracts ready
+* Onboarding plan
+  * Partners are ready (already on board)
+
+Partners:
+* onlus (to find people)
+* courses platforms
+* psychological support
+
+How:
+* Find candidates through onlus associations
+
 ```mermaid
 flowchart TD
-    FindCandidates --> CreateProject
+    FindPartners --> Onboarding
+    Onboarding --> CreateProject
+    FindOnlus --> FindCandidates
+    FindCandidates
+    FindCandidates --> Eligible{Eligible?}
+    Eligible --> |Yes| Onboarding
+    
     CreateProject --> DonationPeriodStarts
+    CreateProject --> MarketingCampaign
     DonationPeriodStarts --> EnoughDonations{Enough donations?}
     EnoughDonations --> |Yes| DonationPeriodEnds
-    EnoughDonations --> |No| ProjectPostponed --> |ReEvaluateProject| CreateProject
-    DonationPeriodEnds --> |Grace period until project start day| ProjectStarts --> Checkpoint
+    EnoughDonations --> |No| DonationsReturned --> |ReEvaluateProject| CreateProject
+    DonationPeriodEnds --> ProjectStarts
+    DonationPeriodEnds --> CandidateMarketing
+    ProjectStarts --> Checkpoint
+    CriticalFailure{CriticalFailure} --> |AdminCancelsProject| ReturnFunds
     Checkpoint --> CheckpointPassed{ChckpointPassed?}
-    CheckpointPassed --> |No| ???
-    CheckpointPassed --> AllCheckpointsPassed{AllCheckpointsPassed?}
+    CheckpointPassed --> |DelayCheckpoint| CheckpointPassed
+    CheckpointPassed --> |MiserablyFailed| ReturnFunds
+    ReturnFunds --> ProjectEnds
+    CheckpointPassed --> |Yes| AllCheckpointsPassed{AllCheckpointsPassed?}
     AllCheckpointsPassed --> |No - next checkpoint| Checkpoint
     AllCheckpointsPassed --> |Yes| ProjectEnds
+    
 ```
 
 ```mermaid

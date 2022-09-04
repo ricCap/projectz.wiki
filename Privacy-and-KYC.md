@@ -6,4 +6,7 @@ Participants:
 
 We share:
 * the name
+* (photoshopped)
 * non-relevant information
+
+Donate to a project instead of a person??

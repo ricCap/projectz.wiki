@@ -32,6 +32,6 @@ journey
       Top up wallet: 1: partner, us   
     section Project started
       Receive payments: 5: partner
-      Approve checkpoints feedback: 5: partner
+      Approve checkpoints: 4: partner
       Cash out: 5: partner
 ```

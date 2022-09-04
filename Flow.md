@@ -12,12 +12,14 @@ Partners:
 * courses platforms
 * psychological support
 
+Partners might have requirements for the candidates
+
 How:
 * Find candidates through onlus associations
 
 ```mermaid
 flowchart TD
-    FindPartners --> Onboarding
+    FindPartners --> FindCandidates
     Onboarding --> CreateProject
     FindOnlus --> FindCandidates
     FindCandidates

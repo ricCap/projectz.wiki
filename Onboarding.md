@@ -9,6 +9,16 @@
 * approving all transactions
 * cashing out requires interacting with a centralized exchange/3rd party
 
+## Wallet options
+* https://celowallet.app/setup
+* https://valoraapp.com/
+* Any other wallet that can interact with the Celo blockchain
+
+## Buy crypto
+* https://ramp.network/. Fess: €2.5 (definitely the cheapest) 
+* https://www.simplex.com/. Fees: a lot
+* https://www.moonpay.com/buy. Fees: €3.99 (only to cUSD or CELO)
+
 
 ```mermaid
 journey

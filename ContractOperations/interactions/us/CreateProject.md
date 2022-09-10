@@ -16,5 +16,5 @@ sequenceDiagram
     end
     loop Interactions
         Manager->>Manager: None
-    end    
+    end
 ```

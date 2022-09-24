@@ -10,7 +10,7 @@ You can find a draft of the application flow [here](Flowchart.md).
 ## Documentation
 * [Flowchart](Flowchart.md)
 * [Development guidelines](DeveloperResources/Guidelines.md)
-* 
+
 ### MVPs designs
 * [v0.0.1](MVPs/v0.0.1/v0.0.1.md)
 
